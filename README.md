@@ -1,4 +1,4 @@
-# അഖിൽ & ഭുമിക — സൽക്കാര ക്ഷണക്കത്ത്
+# അഖിൽ & ഭൂമിക — സൽക്കാര ക്ഷണക്കത്ത്
 
 Static site (HTML, CSS, JavaScript). No build step.
 
