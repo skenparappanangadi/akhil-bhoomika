@@ -529,6 +529,9 @@ footer.site-foot, #opening .op-hint{ font-size:var(--fs-label); line-height:1.7;
 .date-num{ font-size:clamp(5rem, 24vw, 8rem); }
 .countdown b{ font-size:var(--fs-title); }
 .inv-card p, .event p, #closing p, #venue p{ text-wrap:balance; }
+/* parents' names: one line each, same size for both families */
+.inv-card .host{ font-size:min(var(--fs-body), 3.8vw); white-space:nowrap; }
+@media (max-width:720px){ .inv-card .host{ margin-left:-10px; margin-right:-10px; } }
 </style>
 </head>
 <body class="opening">
